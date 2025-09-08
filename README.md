@@ -5,4 +5,4 @@ Materiales de estudio
 Prof. Alcides Jimenez
 
 
-<a href="https://github.com/emmanuel-gimenez/economia-uca/blob/main/Mateco.pdf" target="_blank">PDF.</a>
+<a href="https://github.com/emmanuel-gimenez/economia-uca/blob/main/Mateco.pdf" target="_blank">Manual Matematica para economistas</a>
