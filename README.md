@@ -1,7 +1,7 @@
 # economia-uca
 Materiales de estudio
 
-# Matematica para economistas
+# Matematica para Economistas
 Prof. Alcides Jimenez
 
 
